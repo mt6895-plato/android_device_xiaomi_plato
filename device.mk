@@ -21,6 +21,9 @@ PRODUCT_PACKAGES += \
 # Fingerprint
 TARGET_HAS_UDFPS := true
 
+# MiuiCamera
+$(call inherit-product-if-exists, device/xiaomi/plato-miuicamera/device.mk)
+
 # NFC
 PRODUCT_PACKAGES += \
     com.android.nfc_extras \
