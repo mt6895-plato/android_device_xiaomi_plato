@@ -10,14 +10,19 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device makefile.
 $(call inherit-product, device/xiaomi/plato/device.mk)
 
-# Inherit LineageOS product
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit common custom stuff.
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_plato
-PRODUCT_DEVICE := plato
-PRODUCT_MANUFACTURER := Xiaomi
+# Screen resolutions
+TARGET_SCREEN_HEIGHT := 2712
+TARGET_SCREEN_WIDTH := 1220
+
 PRODUCT_BRAND := Xiaomi
+PRODUCT_DEVICE := plato
+PRODUCT_MANUFACTURER := xiaomi
 PRODUCT_MODEL := 22071212AG
+PRODUCT_NAME := custom_plato
+PRODUCT_SYSTEM_NAME := plato_global
 
 PRODUCT_CHARACTERISTICS := nosdcard
 
