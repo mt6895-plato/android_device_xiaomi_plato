@@ -14,6 +14,10 @@ PRODUCT_COPY_FILES += \
 # Display
 $(call soong_config_set_bool,surfaceflinger,register_displayservice,true)
 
+# Dolby
+PRODUCT_PACKAGES += \
+    DolbyAtmos
+
 # Fingerprint
 TARGET_HAS_UDFPS := true
 
