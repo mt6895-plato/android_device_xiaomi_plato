@@ -64,7 +64,6 @@ PRODUCT_PRODUCT_PROPERTIES += \
 
 PRODUCT_PACKAGES += \
     NoCutoutOverlay \
-    AvoidAppsInCutoutOverlay
 
 # Soong
 PRODUCT_SOONG_NAMESPACES += \
